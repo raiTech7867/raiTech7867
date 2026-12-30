@@ -25,7 +25,7 @@ with experience in building scalable, user-friendly mobile applications.
 - 🏗️ Experienced with MVVM architecture and Android SDK.
 - 🚀 Working with Jetpack Compose, Firebase and REST APIs.
 - 🌐 Expanding my skills in React.js, Node.js and Spring Boot.
-- 💼 Currently working as a Fullstack Developer at Webverse Digital.
+- 💼 Currently working as an Android App Developer at BugendaiTech.
 - 🎯 Interested in building high-quality mobile and web applications.
 
 ---
