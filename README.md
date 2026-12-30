@@ -101,11 +101,11 @@ Biju Patnaik University of Technology (BPUT) — 2017
   <a href="https://github.com/raiTech7867">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://www.linkedin.com/in/rahul-kumar-764763166/" />
+  <a href="https://www.linkedin.com/in/rahul-kumar-764763166/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://portfolio.raitechdev.workers.dev/" />
+  <a href="https://portfolio.raitechdev.workers.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge" />
   </a>
 </p>
 
